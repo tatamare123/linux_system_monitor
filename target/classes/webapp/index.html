@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Linux Dashboard</title>
+    <style>
+        body { font-family: sans-serif; background: #1e1e1e; color: white; display: flex; justify-content: center; padding-top: 50px; }
+        .card { background: #2d2d2d; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.5); width: 300px; text-align: center; }
+        .ram-value { font-size: 2em; color: #4caf50; margin: 10px 0; }
+        button { background: #007acc; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #005f99; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Memory Usage</h2>
+        <div id="ram-display" class="ram-value">-- MB</div>
+        <button id="refresh-btn">Update Now</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
